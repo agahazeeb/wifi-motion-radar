@@ -11,7 +11,7 @@ only WiFi signals?
 🤖 The radar page was built with a little help from Claude.
 
 <p align="center">
-  <img src="radar_live.jpg" width="320" alt="Live radar">
+  <img src="assets/radar_live.jpg" width="320" alt="Live radar">
   <br><em>First live test on my phone (earlier colours)</em>
 </p>
 
@@ -45,15 +45,15 @@ exact measurement.
 <table>
   <tr>
     <td align="center" valign="top">
-      <img src="Nomotion.jpeg" width="300" alt="All clear"><br>
+      <img src="assets/Nomotion.jpeg" width="300" alt="All clear"><br>
       <em>All clear</em>
     </td>
     <td align="center" valign="top">
-      <img src="Motion.jpeg" width="300" alt="Motion near S3"><br>
+      <img src="assets/Motion.jpeg" width="300" alt="Motion near S3"><br>
       <em>Motion near the S3</em>
     </td>
     <td align="center" valign="top">
-      <img src="c5.jpeg" width="300" alt="Motion near C5"><br>
+      <img src="assets/c5.jpeg" width="300" alt="Motion near C5"><br>
       <em>Motion near the C5, with controls</em>
     </td>
   </tr>
