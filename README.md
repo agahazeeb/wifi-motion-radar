@@ -77,8 +77,7 @@ exact measurement.
 
 ## 💡 What I learned
 
-- Guest networks block devices from seeing each other, so the boards
-  talk over ESP-NOW and the S3 runs its own small WiFi for the phone
+- My guest Wi-Fi network had client isolation enabled, preventing direct IP communication between connected devices. I used ESP-NOW for direct board-to-board communication.
 - Board placement matters: the S3 had a weaker signal (-70 dBm) and
   reacted much less than the C5 (-55 dBm)
 
