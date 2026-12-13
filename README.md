@@ -5,8 +5,10 @@
 ![ESP32-C5](https://img.shields.io/badge/ESP32--C5-WiFi%206-purple?logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-IDE-00979D?logo=arduino&logoColor=white)
 
-A weekend test: can two ESP32 boards detect movement in a house using
-only WiFi signals?
+A hands-on test project to explore WiFi sensing. The goal was to see
+whether two ESP32 boards could detect people moving around a house using
+only the WiFi signals already in the air, without any extra sensors, and
+show the results on a live radar page on my phone.
 
 🤖 The radar page was built with a little help from Claude.
 
