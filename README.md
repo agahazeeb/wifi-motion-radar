@@ -41,8 +41,8 @@ and the S3 hosts a live radar page that I open on my phone.
 - 🟡 **Yellow dot:** motion at MID range (about 1.5 to 3.5 m)
 - 🟢 **Green dot:** motion FAR from a board (3.5 m or more)
 
-Distance is estimated from how strong the movement looks. It is not an
-exact measurement.
+**Distance is estimated from how strong the movement looks. It is not an
+exact measurement.**
 
 <table>
   <tr>
