@@ -98,3 +98,11 @@ exact measurement.**
 
 For learning and use in my own home only. Runs on a local guest network
 with no cloud and no stored data.
+
+## 🙏 Credits and inspiration
+
+WiFi sensing is an established technique. This test project was inspired by:
+
+- [Espressif ESP-CSI](https://github.com/espressif/esp-csi): official WiFi CSI toolkit for ESP32
+- [ESPectre](https://github.com/francescopace/espectre): WiFi CSI motion detection for Home Assistant
+- [RuView](https://github.com/ruvnet/RuView): WiFi sensing with ESP32 nodes
